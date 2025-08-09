@@ -25,7 +25,3 @@ Simply open the `index.html` file in any modern web browser such as Chrome, Fire
 - An active internet connection is necessary to fetch live data from the CoinGecko API.  
 - The app automatically refreshes cryptocurrency data every 60 seconds. You can also manually refresh the data by clicking the "Refresh" button.  
 - If data fails to load due to network issues or API problems, an error message will appear prompting you to check your connection.
-
----
-
-Feel free to customize this README as you like! If you want, I can also help you create badges, screenshots, or contribution guidelines for your repo.
